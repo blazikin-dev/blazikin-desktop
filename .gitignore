@@ -1,0 +1,22 @@
+
+# Multiuser Editor access list (local credentials, do not commit).
+.multiuser_access_list.json
+.godot/
+.work/
+output/
+__pycache__/
+*.zip
+
+.env*
+*.exe
+*.mp4
+*.webm
+review/incoming/
+review/original/
+review/staged/
+review/tama/
+review/references/
+review/*.txt
+review/*.json
+review/*.md
+review/*.sha256

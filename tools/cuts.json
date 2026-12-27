@@ -1,0 +1,217 @@
+{
+  "Alert": {
+    "start": 9,
+    "end": 106,
+    "notes": "Front idle 82px tall. Keep startle blink and return."
+  },
+  "CheckingSomething": {
+    "start": 8,
+    "end": 104,
+    "notes": "Left idle 100px. Preserve glasses and paper. Trimmed side-facing rest."
+  },
+  "Congratulate": {
+    "start": 27,
+    "end": 96,
+    "notes": "Left idle 88px. Keep bounce above baseline. Trimmed side-facing rest."
+  },
+  "EmptyTrash": {
+    "start": 1,
+    "end": 110,
+    "notes": "Front idle 102px. Detached debris reaches bottom edge."
+  },
+  "Explain": {
+    "start": 3,
+    "end": 95,
+    "notes": "Front idle 106px turns left by end. Trimmed side-facing rest."
+  },
+  "GestureDown": {
+    "start": 20,
+    "end": 78,
+    "notes": "Left idle 105px. Retain downward lean. Trimmed side-facing rest."
+  },
+  "GestureLeft": {
+    "start": 9,
+    "end": 96,
+    "notes": "Front idle 96px. Tail still moving near end."
+  },
+  "GestureRight": {
+    "start": 14,
+    "end": 85,
+    "notes": "Left idle 90px. Keep final turn. Trimmed side-facing rest."
+  },
+  "GestureUp": {
+    "start": 6,
+    "end": 91,
+    "notes": "Front idle 103px. Keep upward reach."
+  },
+  "GetArtsy": {
+    "start": 4,
+    "end": 109,
+    "notes": "Front idle 93px. Keep brush arc."
+  },
+  "GetAttention": {
+    "start": 2,
+    "end": 120,
+    "notes": "Front idle 110px. Intentional punch-in reaches source top."
+  },
+  "GetTechy": {
+    "start": 13,
+    "end": 103,
+    "notes": "Left idle 109px. Keep tablet withdrawal. Trimmed side-facing rest."
+  },
+  "GetWizardy": {
+    "start": 9,
+    "end": 108,
+    "notes": "Front idle 99px. Preserve sparks above hat."
+  },
+  "GoodBye": {
+    "start": 2,
+    "end": 135,
+    "notes": "Front idle 104px. Keep bicycle exit through first clear frame."
+  },
+  "Greeting": {
+    "start": 30,
+    "end": 111,
+    "notes": "Front idle 83px. Bicycle and stars reach row 9, allow 12px padding above source after alignment. Trimmed side-facing rest."
+  },
+  "Hearing_1": {
+    "start": 13,
+    "end": 120,
+    "notes": "Trim still lead before blink and listening lean. Preserve frontal recovery at end."
+  },
+  "Hide": {
+    "start": 14,
+    "end": 93,
+    "notes": "Trim frontal hold before blink. Tail clears on frame 92, retain that first transparent frame."
+  },
+  "Idle1_1": {
+    "start": 32,
+    "end": 91,
+    "notes": "Keep early blink and full yawn through return. Trim repeated neutral hold. Trimmed side-facing rest."
+  },
+  "IdleAtom": {
+    "start": 11,
+    "end": 110,
+    "notes": "Shorten front-facing lead and tail. Keep hand and orbit effects."
+  },
+  "IdleEyeBrowRaise": {
+    "start": 2,
+    "end": 120,
+    "notes": "Tail starts moving immediately after two still frames and continues through final frame."
+  },
+  "IdleFingerTap": {
+    "start": 28,
+    "end": 106,
+    "notes": "Trim initial side-facing hold and retain settling after tapping. Trimmed side-facing rest."
+  },
+  "IdleHeadScratch": {
+    "start": 5,
+    "end": 110,
+    "notes": "Keep early blink, tilted scratch and upright return."
+  },
+  "IdleRopePile": {
+    "start": 8,
+    "end": 109,
+    "notes": "Trim still lead before tail shifts, preserve entire rope arc and drop."
+  },
+  "IdleSideToSide": {
+    "start": 15,
+    "end": 102,
+    "notes": "Shorten front-facing hold before blink and hold after turn. Especially small source figure. Trimmed side-facing rest."
+  },
+  "IdleSnooze": {
+    "start": 7,
+    "end": 134,
+    "notes": "Trim stills around the full sleep and awakening, ending in a three-quarter stance."
+  },
+  "LookDown": {
+    "start": 25,
+    "end": 79,
+    "notes": "Keep pre-glance blink and full head lift. Slightly oversized source figure. Trimmed side-facing rest."
+  },
+  "LookDownLeft": {
+    "start": 24,
+    "end": 82,
+    "notes": "Trim neutral holds surrounding blink and down-left glance. Trimmed side-facing rest."
+  },
+  "LookDownRight": {
+    "start": 17,
+    "end": 85,
+    "notes": "Shorten three-quarter hold, keep final settling tail motion. Trimmed side-facing rest."
+  },
+  "LookLeft": {
+    "start": 8,
+    "end": 85,
+    "notes": "Trim frontal holds around blink and profile turn. Nearest idle mid-turn is already in motion."
+  },
+  "LookRight": {
+    "start": 24,
+    "end": 91,
+    "notes": "Skip opening blink. Turns right then returns to three-quarter idle. Height 122 to 125 at 320x180. Trimmed side-facing rest."
+  },
+  "LookUp": {
+    "start": 19,
+    "end": 76,
+    "notes": "Remove first blink and trailing hold. Restore cropped legs using the forward-facing Wave body."
+  },
+  "LookUpLeft": {
+    "start": 24,
+    "end": 77,
+    "notes": "Trim long stationary opening and closing. Restore cropped legs using the forward-facing Wave body."
+  },
+  "LookUpRight": {
+    "start": 16,
+    "end": 84,
+    "notes": "Keep transition blink. Restore cropped legs using the forward-facing Wave body."
+  },
+  "Print": {
+    "start": 15,
+    "end": 106,
+    "notes": "Start open-eyed before printer appears and finish after paper fades, before second blink. Height 130."
+  },
+  "Processing": {
+    "start": 27,
+    "end": 96,
+    "notes": "Remove extra initial blink and hold before paw raises. Height 124."
+  },
+  "RestPose": {
+    "start": 0,
+    "end": 120,
+    "notes": "Use the forward Wave blink in place of the side-facing idle, preserving the five second loop."
+  },
+  "Save": {
+    "start": 25,
+    "end": 107,
+    "notes": "Skip blink. Keep entire box jump and recovery. Height 129. Trimmed side-facing rest."
+  },
+  "Searching": {
+    "start": 10,
+    "end": 114,
+    "notes": "Remove front-facing hold, retain blink and turn. Height 110 to 112."
+  },
+  "SendMail": {
+    "start": 19,
+    "end": 98,
+    "notes": "Three-quarter stance enters blink, finishes facing front. Keep launch. Height 136. Trimmed side-facing rest."
+  },
+  "Show": {
+    "start": 20,
+    "end": 120,
+    "notes": "First 20 frames fully transparent. Preserve whole jump, settle and final blink. Final height 128."
+  },
+  "Thinking": {
+    "start": 21,
+    "end": 105,
+    "notes": "Start before pondering gesture, after first blink. Height 133."
+  },
+  "Wave": {
+    "start": 23,
+    "end": 99,
+    "notes": "Drop first blink and hold, finish after paw lowers. Height 133."
+  },
+  "Writing": {
+    "start": 12,
+    "end": 120,
+    "notes": "Remove opening tail flick before writing, retain paper fall and recovery. Height 147."
+  }
+}
